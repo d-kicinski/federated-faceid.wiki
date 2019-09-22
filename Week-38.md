@@ -1,5 +1,5 @@
-# Project status
+## Project status
 
-# What was done
+## What was done
 
-# What I plan to do
+## What I plan to do
